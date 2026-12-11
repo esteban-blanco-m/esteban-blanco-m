@@ -13,7 +13,6 @@
 - 🧑‍🏫 **Teaching Assistant** for **Data Structures** and **Emerging Technologies**.
 - 🛠️ I build complete products end to end: REST APIs, web frontends, native Android apps and the databases behind them.
 - 🌐 I have shipped a production platform for a real restaurant, built distributed systems in C++, and worked on AI projects from search algorithms to Bayesian networks.
-- 📈 460+ commits in 2026 across 20+ public repositories and 3 team organizations.
 
 ## Featured projects
 
