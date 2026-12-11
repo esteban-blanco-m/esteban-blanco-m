@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Esteban Blanco 👋</h1>
-<p align="center"><b>Systems Engineering student · Full-stack & mobile developer · Teaching Assistant</b><br>Pontificia Universidad Javeriana · Bogotá, Colombia</p>
+<p align="center"><b>Systems Engineering student - Frontend lover, full-stack & mobile developer - Teaching Assistant</b><br>Pontificia Universidad Javeriana - Bogotá, Colombia</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/esteban-blanco-2126b530b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -9,41 +9,46 @@
 
 ## About me
 
-- 🎓 Systems Engineering student at **Pontificia Universidad Javeriana**.
-- 🧑‍🏫 **Teaching Assistant** for **Data Structures** and **Emerging Technologies**.
-- 🛠️ I build complete products end to end: REST APIs, web frontends, native Android apps and the databases behind them.
-- 🌐 I have shipped a production platform for a real restaurant, built distributed systems in C++, and worked on AI projects from search algorithms to Bayesian networks.
+<img align="right" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="230" alt="cat furiously typing" title="me centering a div">
+
+\- 🎓 Systems Engineering student at **Pontificia Universidad Javeriana**  
+\- 🧑‍🏫 **Teaching Assistant** for **Data Structures** and **Emerging Technologies**  
+\- 🎨 **Frontend is my favorite part**: turning an idea into a UI that feels good to use (Angular, TypeScript, SCSS)  
+\- 🛠️ I also build the rest of the product: REST APIs, native Android apps and the databases behind them  
+\- 🌐 Shipped a production platform for a real restaurant, built distributed systems in C++ and worked on AI projects  
+\- 📈 460+ commits in 2026 across 20+ public repositories and 3 team organizations  
+\- 🐈‍⬛ Current status: the cat on the right, trying to center a div since 2024  
 
 ## Featured projects
 
 | Project | What it is | Stack |
 |---------|------------|-------|
-| 🍽️ [**Terra Galega**](https://github.com/Terra-Galega/TerraGalega) | Ordering, reservations and delivery platform for a restaurant, with web app, Android app, REST API and WhatsApp assistant. **In production.** | Spring Boot · Angular · Kotlin · PostgreSQL · Docker |
-| 🅿️ [**ParkMe**](https://github.com/ICM2610G1/ParkMe) | Android app to find, book and rate parking lots, with maps, chat and push notifications. | Kotlin · Jetpack Compose · Firebase · Google Maps |
-| 🚦 [**Smart Urban Traffic**](https://github.com/esteban-blanco-m/proyecto-sistemas-distribuidos) | Distributed system across 3 nodes: traffic sensors, real-time analytics, traffic-light control, replication and fault tolerance. | C++ · ZeroMQ · MongoDB · multithreading |
-| 💧 [**ParamoSense**](https://github.com/esteban-blanco-m/paramosense) | Water monitoring for high-Andean páramos with simulated IoT sensors, interactive map, alerts and reports. | Angular · Node.js · Express · MongoDB |
-| 🛒 [**Syntara**](https://github.com/esteban-blanco-m/syntara) | Price comparison and tracking platform with retailer reports. Monorepo with frontend, backend and database. | Angular · Express · MongoDB · OpenAI API |
-| 🧬 [**Genome Processor**](https://github.com/esteban-blanco-m/proyecto-genoma) | FASTA genome tool with Huffman compression and shortest paths on graphs. | C++ · data structures |
-| 🗣️ [**Milenguaje**](https://github.com/esteban-blanco-m/proyecto-lenguaje) | Interpreter for a Spanish-keyword programming language. | Java · ANTLR4 |
+| 🍽️ [**Terra Galega**](https://github.com/Terra-Galega/TerraGalega) | Ordering, reservations and delivery platform for a restaurant, with web app, Android app, REST API and WhatsApp assistant. **In production.** | Spring Boot - Angular - Kotlin - PostgreSQL - Docker |
+| 🅿️ [**ParkMe**](https://github.com/ICM2610G1/ParkMe) | Android app to find, book and rate parking lots, with maps, chat and push notifications. | Kotlin - Jetpack Compose - Firebase - Google Maps |
+| 🚦 [**Smart Urban Traffic**](https://github.com/esteban-blanco-m/proyecto-sistemas-distribuidos) | Distributed system across 3 nodes: traffic sensors, real-time analytics, traffic-light control, replication and fault tolerance. | C++ - ZeroMQ - MongoDB - multithreading |
+| 💧 [**ParamoSense**](https://github.com/esteban-blanco-m/paramosense) | Water monitoring for high-Andean páramos with simulated IoT sensors, interactive map, alerts and reports. | Angular - Node.js - Express - MongoDB |
+| 🛒 [**Syntara**](https://github.com/esteban-blanco-m/syntara) | Price comparison and tracking platform with retailer reports. Monorepo with frontend, backend and database. | Angular - Express - MongoDB - OpenAI API |
+| 🧬 [**Genome Processor**](https://github.com/esteban-blanco-m/proyecto-genoma) | FASTA genome tool with Huffman compression and shortest paths on graphs. | C++ - data structures |
+| 🗣️ [**Milenguaje**](https://github.com/esteban-blanco-m/proyecto-lenguaje) | Interpreter for a Spanish-keyword programming language. | Java - ANTLR4 |
 
 <details>
 <summary><b>🤖 Artificial Intelligence</b></summary>
 
-- [Search algorithms](https://github.com/esteban-blanco-m/proyecto-busqueda): DFS, BFS, uniform cost, A\*
-- [A\* in Prolog](https://github.com/esteban-blanco-m/proyecto-a-estrella): battery-constrained robot planning
-- [First-order logic resolution](https://github.com/esteban-blanco-m/proyecto-resolucion-logica): unification and refutation in Python
-- [Bayesian network inference](https://github.com/esteban-blanco-m/proyecto-red-bayesiana): inference by enumeration in Python
-- [Fuzzy logic](https://github.com/esteban-blanco-m/proyecto-logica-difusa): Mamdani inference system
+\- [Search algorithms](https://github.com/esteban-blanco-m/proyecto-busqueda): DFS, BFS, uniform cost, A\*  
+\- [A\* in Prolog](https://github.com/esteban-blanco-m/proyecto-a-estrella): battery-constrained robot planning  
+\- [First-order logic resolution](https://github.com/esteban-blanco-m/proyecto-resolucion-logica): unification and refutation in Python  
+\- [Bayesian network inference](https://github.com/esteban-blanco-m/proyecto-red-bayesiana): inference by enumeration in Python  
+\- [Fuzzy logic](https://github.com/esteban-blanco-m/proyecto-logica-difusa): Mamdani inference system  
 </details>
 
 <details>
 <summary><b>📚 Core coursework</b></summary>
 
-- **Data Structures:** [Genome processor](https://github.com/esteban-blanco-m/proyecto-genoma) · [AVL tree and graph labs (Prim, Dijkstra)](https://github.com/esteban-blanco-m/talleres-estructuras-datos)
-- **Databases:** [Oracle SQL projects: bank loans and property rentals](https://github.com/esteban-blanco-m/proyecto-bases-de-datos)
-- **Intro to Programming:** [C++ exercises and final project](https://github.com/esteban-blanco-m/ejercicios-programacion)
-- **Mobile Computing:** [Lab 1](https://github.com/esteban-blanco-m/taller-1-movil) · [Lab 2](https://github.com/esteban-blanco-m/taller-2-movil) · [Lab 3: real-time map](https://github.com/CM-T3/taller-3-cm) · [ParkMe prototype](https://github.com/esteban-blanco-m/parkme-prototipo)
-- **Web:** [HTML/CSS/JS lab](https://github.com/esteban-blanco-m/taller-web) · [Booking scraper Chrome extension](https://github.com/esteban-blanco-m/proyecto-web-scraping)
+\- **Data Structures:** [Genome processor](https://github.com/esteban-blanco-m/proyecto-genoma) - [AVL tree and graph labs (Prim, Dijkstra)](https://github.com/esteban-blanco-m/talleres-estructuras-datos)  
+\- **Databases:** [Oracle SQL projects: bank loans and property rentals](https://github.com/esteban-blanco-m/proyecto-bases-de-datos)  
+\- **Intro to Programming:** [C++ exercises and final project](https://github.com/esteban-blanco-m/ejercicios-programacion)  
+\- **Mobile Computing:** [Lab 1](https://github.com/esteban-blanco-m/taller-1-movil) - [Lab 2](https://github.com/esteban-blanco-m/taller-2-movil) - [Lab 3: real-time map](https://github.com/CM-T3/taller-3-cm) - [ParkMe prototype](https://github.com/esteban-blanco-m/parkme-prototipo)  
+\- **Web:** [HTML/CSS/JS lab](https://github.com/esteban-blanco-m/taller-web) - [Booking scraper Chrome extension](https://github.com/esteban-blanco-m/proyecto-web-scraping)  
 </details>
 
 ## Tech stack
@@ -57,15 +62,9 @@
 **Data, cloud & tools**<br>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="36" title="PostgreSQL" alt="PostgreSQL"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="36" title="MongoDB" alt="MongoDB"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" width="36" title="Firebase" alt="Firebase"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="36" title="Docker" alt="Docker"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="36" title="Git" alt="Git"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="36" title="GitHub" alt="GitHub"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" width="36" title="Android Studio" alt="Android Studio"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" width="36" title="IntelliJ" alt="IntelliJ">
 
-**Also worked with:** ZeroMQ · REST APIs · JWT · Google Maps API · Firebase Cloud Messaging · Chart.js · ANTLR4 · Prolog · Chrome Extensions (MV3)
+**Also worked with:** ZeroMQ - REST APIs - JWT - Google Maps API - Firebase Cloud Messaging - Chart.js - ANTLR4 - Prolog - Chrome Extensions (MV3)
 
 ## What I'm into
 
-`Full-stack development` · `Mobile apps` · `Distributed systems` · `Artificial intelligence` · `Emerging technologies`
+`Frontend development` - `Full-stack development` - `Mobile apps` - `Distributed systems` - `Artificial intelligence` - `Emerging technologies`
 
----
-
-<p align="center">
-  <img src="https://media.giphy.com/media/NTur7XlVDUdqM/giphy.gif" width="320" alt="This is fine"><br>
-  <i>me after deploying to production on a Friday</i>
-</p>
