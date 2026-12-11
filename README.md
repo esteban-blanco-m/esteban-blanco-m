@@ -15,9 +15,10 @@ Estudiante de **Ingeniería de Sistemas** en la Pontificia Universidad Javeriana
 | [**Terra Galega**](https://github.com/Terra-Galega/TerraGalega) | Plataforma de pedidos, reservas y domicilios para un restaurante: web, app móvil, API y asistente por WhatsApp. En producción. | Spring Boot · Angular · Kotlin · PostgreSQL |
 | [**ParkMe**](https://github.com/ICM2610G1/ParkMe) | App para encontrar, reservar y calificar parqueaderos, con chat y notificaciones. | Kotlin · Jetpack Compose · Firebase |
 | [**ParamoSense**](https://github.com/esteban-blanco-m/paramosense) | Monitoreo hídrico de páramos con sensores IoT simulados, mapa y alertas. | Angular · Node.js · MongoDB |
-| [**Syntara**](https://github.com/esteban-blanco-m/syntara) | Comparador y seguimiento de precios con reportes para distribuidores. | Angular · Chart.js |
+| [**Syntara**](https://github.com/esteban-blanco-m/syntara) | Comparador y seguimiento de precios con reportes para distribuidores (monorepo: front, back y base de datos). | Angular · Express · MongoDB |
 | [**Sistemas distribuidos**](https://github.com/esteban-blanco-m/proyecto-sistemas-distribuidos) | Monitoreo de tráfico urbano entre tres nodos con mensajería y réplica. | C++ · ZeroMQ · MongoDB |
 | [**Milenguaje**](https://github.com/esteban-blanco-m/proyecto-lenguaje) | Intérprete de un lenguaje de programación en español. | Java · ANTLR4 |
+| [**Proyecto Genoma**](https://github.com/esteban-blanco-m/proyecto-genoma) | Procesamiento de genomas FASTA: compresión con Huffman y rutas mínimas con grafos. | C++ · Estructuras de datos |
 
 ### Inteligencia artificial
 
@@ -26,6 +27,12 @@ Estudiante de **Ingeniería de Sistemas** en la Pontificia Universidad Javeriana
 [Resolución lógica](https://github.com/esteban-blanco-m/proyecto-resolucion-logica) ·
 [Red bayesiana](https://github.com/esteban-blanco-m/proyecto-red-bayesiana) ·
 [Lógica difusa](https://github.com/esteban-blanco-m/proyecto-logica-difusa)
+
+### Estructuras de datos
+
+[Proyecto Genoma](https://github.com/esteban-blanco-m/proyecto-genoma) ·
+[Talleres: árbol AVL y grafos](https://github.com/esteban-blanco-m/talleres-estructuras-datos) ·
+[Ejercicios de programación](https://github.com/esteban-blanco-m/ejercicios-programacion)
 
 ### Otros
 
