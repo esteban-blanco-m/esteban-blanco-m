@@ -15,9 +15,8 @@
 \- 🧑‍🏫 **Teaching Assistant** for **Data Structures** and **Emerging Technologies**  
 \- 🎨 **Frontend is my favorite part**: turning an idea into a UI that feels good to use (Angular, TypeScript, SCSS)  
 \- 🛠️ I also build the rest of the product: REST APIs, native Android apps and the databases behind them  
-\- 🌐 Shipped a production platform for a real restaurant, built distributed systems in C++ and worked on AI projects  
-\- 📈 460+ commits in 2026 across 20+ public repositories and 3 team organizations  
-\- 🐈‍⬛ Current status: the cat on the right, trying to center a div since 2024  
+\- 🌐 Shipped a production platform for a restaurant, built distributed systems in C++ and worked on AI projects  
+
 
 ## Featured projects
 
