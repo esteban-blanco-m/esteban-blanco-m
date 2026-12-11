@@ -28,11 +28,11 @@ Estudiante de **Ingeniería de Sistemas** en la Pontificia Universidad Javeriana
 [Red bayesiana](https://github.com/esteban-blanco-m/proyecto-red-bayesiana) ·
 [Lógica difusa](https://github.com/esteban-blanco-m/proyecto-logica-difusa)
 
-### Estructuras de datos
+### Cursos de fundamentación
 
-[Proyecto Genoma](https://github.com/esteban-blanco-m/proyecto-genoma) ·
-[Talleres: árbol AVL y grafos](https://github.com/esteban-blanco-m/talleres-estructuras-datos) ·
-[Ejercicios de programación](https://github.com/esteban-blanco-m/ejercicios-programacion)
+**Estructuras de datos:** [Proyecto Genoma](https://github.com/esteban-blanco-m/proyecto-genoma) · [Talleres: árbol AVL y grafos](https://github.com/esteban-blanco-m/talleres-estructuras-datos)  
+**Bases de datos:** [Préstamos bancarios y agencia de rentas en Oracle SQL](https://github.com/esteban-blanco-m/proyecto-bases-de-datos)  
+**Introducción a la programación:** [Ejercicios y proyecto final en C++](https://github.com/esteban-blanco-m/ejercicios-programacion)
 
 ### Otros
 
